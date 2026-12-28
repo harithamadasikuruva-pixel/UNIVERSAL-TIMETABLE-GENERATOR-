@@ -10,3 +10,9 @@ Clash-free timetable generator for any number of classes.
 
 ## Language
 Python
+
+## How to Run
+1. Copy the code from timetable.py
+2. Open Google Colab: colab.research.google.com
+3. Create a New Notebook and paste the code
+4. Click the Play button and enter the inputs
