@@ -3,16 +3,28 @@
 Clash-free timetable generator for any number of classes.
 
 ## Features
-- User can enter any number of classes like MCA, MBA, CSE, ECE
-- Same faculty will not come in same period in 2 classes
-- Same subject will not repeat on same day
-- One faculty can teach different subjects
+- Type any number of classes (up to 30)
+- Type any number of periods per day
+- Enter Subject - Faculty for every class
+- No faculty clash: one faculty will not come in two classes at the same time
+- Lunch break option
+- Saturday option
+- Change any period later, with clash checking
+- Download the timetable as PDF
+- Colour timetable, scroll sideways to see all periods
 
-## Language
-Python
+## How to use
+1. Enter the number of classes
+2. Enter the number of periods per day
+3. Enter Subject - Faculty in each line for every class
+4. Click Generate Timetable
+5. To change a period, tick "Do you want any changes?", select class, day and period, enter the new Subject - Faculty and click Update Change
+6. Click Prepare PDF to download the PDF
 
-## How to Run
-1. Copy the code from timetable.py
-2. Open Google Colab: colab.research.google.com
-3. Create a New Notebook and paste the code
-4. Click the Play button and enter the inputs
+## Files in this repository
+- timetable.py : main code (for GitHub)
+- requirements.txt : packages needed to run the code
+
+## Packages
+- gradio
+- reportlab
